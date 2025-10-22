@@ -1,0 +1,87 @@
+*{
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+}
+body{
+    background-color: white;
+    color:black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+main{
+    height: 37rem;
+    width: 23.5rem;
+    border-radius: 3rem;
+    border: 1rem solid black;
+    margin: auto;
+    margin-top: 5rem;
+    box-shadow: 2px 0 0 rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    position: relative;
+    background-color: #fff;
+}
+
+.bluesection{
+    position: relative;
+    flex-direction: column;
+    align-items: center;
+    height: 300px;
+    width: 100%;
+    display: flex;
+}
+.bluesection::before{
+    content: '';
+    position: absolute;
+    background-color: rgb(82, 136, 244);
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 0 20%);
+    width: 100%;
+    height: 100%;
+}
+.whitesection{
+    color: black;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1.5rem;
+}
+.list{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+}
+.features{
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+}
+main::before{
+    content: "";
+    top: 0;
+    background-color: black;
+    width: 180px;
+    height: 30px;
+    z-index: 1;
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    position: absolute;
+}
+.card{
+    width: 300px;
+    position: absolute;
+    top: 5rem;
+}
+h1{
+    z-index: 1;
+    margin-top: 3rem;
+    color: white;
+    font-size: 18px;
+
+}
+h6{
+    color: gray;
+}
